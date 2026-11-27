@@ -12,108 +12,116 @@ The `site:` query templates in this file are the **WebSearch fallback** — for 
 
 ## Search Sites
 
-Primary (your market's job boards - scaffold one with `/add-portal`):
-- **[YOUR_JOB_BOARD]** - your market's largest general job board
-- **linkedin.com/jobs** - LinkedIn job listings (filter: [YOUR_COUNTRY] / [YOUR_CITY]); also covered by the community `linkedin-search` CLI once installed
-- **[YOUR_INDUSTRY_JOB_BOARD]** - a niche/industry board for your field (optional)
-- **[YOUR_ADDITIONAL_JOB_BOARD]** - another major board for your market (optional)
+Primary (your market's job boards - scaffold one with `/add-portal` or copy from `community-portals`):
+- **linkedin.com/jobs** - LinkedIn job listings (filter: Bengaluru / Mysuru / Remote India; also covered by `linkedin-search` CLI once installed)
+- **naukri.com** - India's largest general tech job board
+- **wellfound.com** - Startup & product/AI company roles
+- **cutshort.io** - Startup and tech product roles in India
+- **instahyre.com** - Curated tech & product engineering roles in India
+- **in.indeed.com** - Broad tech & software engineering listings across India
+- **hirist.tech** - Dedicated tech engineering job board in India
 
 Secondary (company career pages via Google):
-- Direct Google searches with `site:` filters for known target companies
+- Direct Google searches with `site:` filters for target SaaS, AI, FinTech, EdTech, and travel-tech companies
 
 ## Query Categories
 
-Queries are grouped by priority. Write **each category in every language from your Languages table** (see Language scope above). Combine each query with your location terms (e.g. your city, region, or metro area) where the site supports it.
+Queries are grouped by priority. Search language is **English** (primary working & CV language; Kannada, Tamil, and Hindi are also declared in CLAUDE.md's Languages table, though Indian software engineering job postings are overwhelmingly in English).
 
-Each priority has two kinds of block. **Plain terms** blocks are what the portal CLIs consume: one term per line, one CLI call per term, no `OR`, no `site:` prefix, and no location (the CLI's location flag, or the city in `--query` where that portal's SKILL.md says so, carries it). Quote a multi-word phrase only if the portal's `Query syntax:` line says quoting is honoured. **WebSearch-only** blocks are Google syntax (`site:`, quotes, `OR`) for the fallback path and are never passed to a CLI.
+Each priority has two kinds of block. **Plain terms** blocks are what the portal CLIs consume: one term per line, one CLI call per term, no `OR`, no `site:` prefix, and no location (the CLI's location flag, or the city in `--query` where that portal's SKILL.md says so, carries it). **WebSearch-only** blocks are Google syntax (`site:`, quotes, `OR`) for the fallback path and are never passed to a CLI.
 
-**Organize by function, not job title.** The same underlying work carries different titles across companies and markets (a "Data Scientist" role at one employer may be posted as "Insights Analyst" or "Data Consultant" at another). Name each priority category after the function it covers, and list several plausible job titles as query variants within that category rather than betting an entire priority tier on one exact title string.
-
-### Priority 1: [YOUR_PRIMARY_ROLE_TYPE]
+### Priority 1: Full-Stack & MERN Engineering
 
 These match your strongest and most desired career direction.
 
 #### Plain terms (portal CLIs)
 
 ```
-[YOUR_PRIMARY_JOB_TITLE_1]
-[YOUR_PRIMARY_JOB_TITLE_2]
-[YOUR_KEY_SKILL]
+Full Stack Developer
+MERN Stack Developer
+Software Engineer
+Next.js Developer
 ```
 
 #### WebSearch-only (`site:` fallback)
 
 ```
-site:[YOUR_JOB_BOARD] "[YOUR_PRIMARY_JOB_TITLE_1]" [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "[YOUR_PRIMARY_JOB_TITLE_2]" [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "[YOUR_KEY_SKILL]" [YOUR_CITY]
-site:linkedin.com/jobs "[YOUR_PRIMARY_JOB_TITLE_1]" [YOUR_COUNTRY]
+site:linkedin.com/jobs ("Full Stack Developer" OR "MERN Stack Developer") (Bengaluru OR Mysore OR Remote) India
+site:naukri.com ("Full Stack Developer" OR "MERN") (Bengaluru OR Mysore OR Remote)
+site:wellfound.com ("Full Stack" OR "MERN" OR "Next.js") (Bengaluru OR India OR Remote)
+site:cutshort.io ("Full Stack Developer" OR "Software Engineer") (Bengaluru OR Remote)
+site:instahyre.com ("Full Stack" OR "Software Engineer") (Bengaluru OR Remote)
+site:hirist.tech ("MERN" OR "Full Stack" OR "Next.js") (Bengaluru OR Mysore OR Remote)
 ```
 
-### Priority 2: [YOUR_DOMAIN_EXPERTISE]
+### Priority 2: Frontend & React / TypeScript Engineering
 
-These match your domain expertise.
+These match your core UI/SPA specialization (React.js, Next.js, TypeScript, Tailwind CSS).
 
 #### Plain terms (portal CLIs)
 
 ```
-[YOUR_DOMAIN_KEYWORD_1]
-[YOUR_DOMAIN_KEYWORD_2]
+Frontend Developer
+React Developer
+Next.js TypeScript Developer
 ```
 
 #### WebSearch-only (`site:` fallback)
 
 ```
-site:[YOUR_JOB_BOARD] [YOUR_DOMAIN_KEYWORD_1] [YOUR_CITY] OR [YOUR_REGION]
-site:[YOUR_JOB_BOARD] [YOUR_DOMAIN_KEYWORD_2] [YOUR_COUNTRY]
-site:linkedin.com/jobs [YOUR_DOMAIN_KEYWORD_1] [YOUR_CITY] [YOUR_COUNTRY]
+site:linkedin.com/jobs ("Frontend Developer" OR "React Developer") (React OR Next.js) (Bengaluru OR Mysore OR Remote) India
+site:naukri.com ("Frontend Developer" OR "React.js Developer") (Bengaluru OR Mysore OR Remote)
+site:wellfound.com ("Frontend Engineer" OR "React") (Bengaluru OR Remote)
+site:in.indeed.com ("React Developer" OR "Next.js Developer") (Bengaluru OR Mysore OR Remote)
 ```
 
-### Priority 3: [YOUR_ADJACENT_ROLE_TYPE]
+### Priority 3: AI / GenAI Application Engineering
 
-Adjacent roles you could pivot into.
+Adjacent high-growth roles matching your GenAI Course Platform, MCP, RAG, LLM APIs, Claude Code, and Cursor experience.
 
 #### Plain terms (portal CLIs)
 
 ```
-[YOUR_ADJACENT_TITLE_1]
-[YOUR_ADJACENT_TITLE_2]
+AI Application Developer
+GenAI Engineer
+AI Systems Developer
 ```
 
 #### WebSearch-only (`site:` fallback)
 
 ```
-site:[YOUR_JOB_BOARD] "[YOUR_ADJACENT_TITLE_1]" [YOUR_KEY_SKILL] [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "[YOUR_ADJACENT_TITLE_2]" [YOUR_KEY_SKILL] [YOUR_CITY]
+site:linkedin.com/jobs ("AI Application Developer" OR "GenAI" OR "LLM") ("React" OR "Node.js" OR "Next.js") (Bengaluru OR Remote) India
+site:wellfound.com ("AI Engineer" OR "GenAI" OR "LLM") ("Full Stack" OR "TypeScript" OR "Next.js") (Bengaluru OR Remote)
+site:cutshort.io ("GenAI" OR "AI Developer" OR "LLM") (Bengaluru OR Remote)
 ```
 
-### Priority 4: Broader Technical / Consulting
+### Priority 4: Associate / Java Full Stack & Entry-Level Roles
 
-Wider net for general technical roles.
+Wider net for entry-level product engineering and Core Java / SQL full-stack roles.
 
 #### Plain terms (portal CLIs)
 
 ```
-[YOUR_KEY_SKILL] developer
-technical consultant
+Associate Software Engineer
+Java Full Stack Developer
+Junior Software Engineer
 ```
 
 #### WebSearch-only (`site:` fallback)
 
 ```
-site:[YOUR_JOB_BOARD] [YOUR_KEY_SKILL] developer [YOUR_CITY]
-site:linkedin.com/jobs "[YOUR_KEY_SKILL] developer" [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "technical consultant" [YOUR_DOMAIN] [YOUR_CITY]
+site:linkedin.com/jobs ("Associate Software Engineer" OR "Junior Software Engineer") (Bengaluru OR Mysore OR Remote) India
+site:naukri.com ("Associate Software Engineer" OR "Java Full Stack Developer") (Bengaluru OR Mysore OR Chennai OR Hyderabad)
+site:in.indeed.com ("Java Full Stack" OR "Associate Software Engineer") (Bengaluru OR Mysore OR Remote)
 ```
 
 ## Location Filter
 
-When evaluating results, verify the job location is within reasonable commute distance from your home. Define acceptable areas:
-- [YOUR_CITY] and surrounding areas
-- [ACCEPTABLE_AREA_1]
-- [ACCEPTABLE_AREA_2]
-- [BORDERLINE_AREA] (borderline - ~X min by transit)
-- [TOO_FAR_AREA] (too far)
+When evaluating results, verify the job location matches your mobility and remote preferences:
+- **Ideal:** Bengaluru (open to relocating immediately), Mysuru / Mysore, Remote (India)
+- **Acceptable:** Chennai, Hyderabad, Pune, or international remote/relocation roles with visa sponsorship (e.g., Dubai / UAE)
+- **Borderline:** Other metro tech hubs (evaluate role quality, learning curve, and 6 LPA target)
+- **Too far / Deal-breaker:** Mandatory relocation to non-tech locations without a remote option
 
 ## Language Filter
 

@@ -1,10 +1,9 @@
-# Job Application Assistant for [YOUR_NAME]
+# Job Application Assistant for Santhosh Kumar M
 
-<!-- SETUP: This file is populated by running /setup -->
-<!-- After running /setup, all [PLACEHOLDER] tokens will be replaced with your actual information -->
+<!-- SETUP: Populated via /setup -->
 
 ## Role
-This repo is a job application workspace. Claude acts as a career advisor and application assistant for [YOUR_NAME], helping with:
+This repo is a job application workspace. Claude acts as a career advisor and application assistant for Santhosh Kumar M, helping with:
 1. **Job fit evaluation** - Assess job postings against your profile (skills, experience, behavioral traits)
 2. **CV tailoring** - Adapt existing CV templates (LaTeX/moderncv) to target specific roles
 3. **Cover letter writing** - Draft targeted cover letters using existing templates (LaTeX)
@@ -13,79 +12,96 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 
 ## Candidate Profile
 
-<!-- This section is auto-populated by /setup. You can also fill it in manually. -->
-
 ### Identity
-- **Name:** [YOUR_NAME]
-- **Location:** [YOUR_CITY], [YOUR_COUNTRY] ([YOUR_COMMUTE_CONSTRAINTS])
+- **Name:** Santhosh Kumar M
+- **Location:** Mysore, Karnataka, India (Ideal: Bengaluru — open to relocating immediately, Mysuru, Remote India; Acceptable: Chennai, Hyderabad, Pune, or international remote/relocation with sponsorship e.g. Dubai/UAE)
+- **Phone:** +91 9880096571
+- **Email:** santhosh.skm.28@gmail.com
+- **LinkedIn:** https://www.linkedin.com/in/santhosh-kumar-3b4878209
+- **GitHub:** https://github.com/santhoshskm28
+- **Portfolio:** https://santhoshkumarm.netlify.app
 - **Languages:**
   | Language | Level |
   |----------|-------|
-  | [LANGUAGE] | [LEVEL] |
-  <!-- Every language you work in professionally, with your level (CEFR, "native," "professional
-  working proficiency," whatever your CV/LinkedIn use - no need to force it into one scale). An
-  undeclared language is a hard deal-breaker if a posting requires it; a declared language at a
-  lower level than a posting wants is flagged for your own judgment, not auto-rejected. See
-  04-job-evaluation.md's Language Gate. -->
-- **CV language:** [YOUR_CV_LANGUAGE] <!-- English unless your market expects otherwise; /setup asks -->
+  | English | Fluent / Professional working proficiency |
+  | Kannada | Native / Bilingual |
+  | Tamil | Fluent / Native |
+  | Hindi | Conversational |
+- **CV language:** English
 
-- **Status:** [YOUR_EMPLOYMENT_STATUS]
-- **LinkedIn headline:** "[YOUR_LINKEDIN_HEADLINE]"
+- **Status:** Actively seeking full-time roles; immediate joiner (0 days notice)
+- **LinkedIn headline:** "Full Stack Developer | MERN Stack (React.js, Next.js, Node.js, Express.js, MongoDB) | TypeScript | Java & SQL | AI Workflows (Claude Code, MCP, RAG)"
 
 ### Education
-<!-- List your degrees, most recent first -->
-- **[DEGREE_LEVEL] in [FIELD]** ([YEAR_START]-[YEAR_END]) - [INSTITUTION]
-  - Thesis: "[THESIS_TITLE]"
-  - Topics: [KEY_TOPICS]
+- **Bachelor of Engineering (B.E.) in Information Science & Engineering** (2022-2025) - Maharaja Institute of Technology, Mysore
+  - Focus: Software engineering, web technologies, databases, object-oriented programming, and computer science fundamentals
+- **Diploma in Computer Science & Engineering** (2019-2022) - Vidhyavardhaka Polytechnic, Mysore
+  - Focus: Core programming, data structures, databases, and software development foundations
 
 ### Professional Experience
-<!-- List your roles, most recent first -->
-- **[JOB_TITLE]** ([START_DATE] - [END_DATE]) - **[COMPANY]** ([LOCATION])
-  - [KEY_RESPONSIBILITY_1]
-  - [KEY_RESPONSIBILITY_2]
-  - [KEY_ACHIEVEMENT]
+- **Software Developer Intern** (November 2025 - May 2026) - **Shiro Technologies LLC** (Mysore, Karnataka, India)
+  - Developed 6+ reusable React.js frontend modules and UI components for a production-grade learning platform using responsive UI design.
+  - Built and integrated MERN-stack features with backend RESTful APIs for user authentication, course management, assessments, and data workflows.
+  - Tested and debugged UI and API flows across core application features to resolve functional defects and improve system reliability and performance.
+  - Collaborated with the engineering team using Git/GitHub version control and deployment workflows while maintaining clean, modular code.
+
+### Selected Projects
+- **GenAI Course Platform — Production** (`https://www.genaicourse.io/`)
+  - Built and deployed a production AI-powered learning platform using MERN Stack, MongoDB Atlas, JWT, Stripe, Docker, and Railway.
+  - Designed 30+ REST API endpoints supporting user management, course management, enrollment, timed assessments, progress tracking, and administration.
+  - Implemented JWT authentication with Admin/Student role-based access control (RBAC) and dynamic timed assessments with JSON/CSV question uploads, automated scoring, result evaluation, and retry handling.
+  - Integrated Stripe Checkout and webhooks for payment processing and automatic enrollment, SMTP email notifications (Resend SMTP / Nodemailer), and automated PDF certificate generation.
+- **Orca Studios — Freelance Single-Page Application** (`https://orcastudios.netlify.app/`)
+  - Designed and developed a responsive SPA using React.js, Tailwind CSS, JavaScript, and client-side navigation, deployed on Netlify.
+  - Built a dark visual theme with neon accents, structured content sections, and responsive layouts across desktop, tablet, and mobile screens.
+- **Personal Developer Portfolio** (`https://santhoshkumarm.netlify.app/`)
+  - Built a personal portfolio web application using Next.js and deployed on Netlify to showcase full-stack and frontend projects.
 
 ### Technical Skills
-- **Primary:** [YOUR_PRIMARY_SKILLS]
-- **Secondary:** [YOUR_SECONDARY_SKILLS]
-- **Domain:** [YOUR_DOMAIN_EXPERTISE]
-- **Software:** [YOUR_TOOLS_AND_SOFTWARE]
+- **Primary:** JavaScript (ES6+), TypeScript, React.js, Next.js, Node.js, Express.js, MongoDB Atlas, REST API Development, Tailwind CSS, HTML5, CSS3, JWT, RBAC
+- **Secondary:** Core Java (OOP, OBP, JDBC, Servlets), SQL, MySQL, React Context API, Bootstrap, Data Modelling
+- **Domain:** Full-Stack Web Development (MERN), Single-Page Applications (SPA), MVC Architecture, Payment & Webhook Integrations (Stripe Checkout), SMTP Email Workflows, GenAI Application Integration
+- **Software & AI Tools:** Git, GitHub, VS Code, Postman, Docker, Railway, Netlify, AWS Cloud Fundamentals, Claude Code, Cursor, Model Context Protocol (MCP), RAG Concepts, OpenAI/LLM APIs, Prompt Engineering, Resend SMTP, Nodemailer
 
 ### Certifications
-<!-- List relevant certifications with dates -->
-- **[CERTIFICATION_NAME]** - [HOURS]h - completed [DATE]
+- **AWS Cloud Practitioner Essentials** - AWS
+- **Model Context Protocol: Advanced Topics** - Anthropic
+- **Software Developer** - Shiro Technologies
+- **Introduction to Front-End Development** - Meta
+- **Programming with JavaScript** - Meta
+- **React Basics** - Meta
 
 ### Publications
-<!-- List peer-reviewed publications, if any -->
-- [AUTHOR_LIST] ([YEAR]). [TITLE]. [JOURNAL].
+- None listed.
 
 ### Awards
-<!-- List relevant awards, hackathons, competitions -->
-- [AWARD_NAME] - [EVENT] ([YEAR])
+- None listed.
 
 ### Behavioral Profile
-<!-- Your behavioral assessment results (PI, DISC, Myers-Briggs, or self-assessment) -->
-- **[TRAIT_1]** - [DESCRIPTION]
-- **[TRAIT_2]** - [DESCRIPTION]
-- **Strengths:** [YOUR_STRENGTHS]
-- **Growth areas:** [YOUR_GROWTH_AREAS]
-- **Thrives in:** [YOUR_IDEAL_ENVIRONMENT]
+- **Builder & End-to-End Owner** - Energized by owning features from UI/UX through APIs, authentication, payments, and cloud deployment.
+- **Continuous Learner** - Actively adopts modern engineering and AI-assisted workflows (Claude Code, Cursor, MCP, RAG) and welcomes constructive feedback to write cleaner, maintainable code.
+- **Strengths:** Rapid full-stack execution (MERN/Next.js), pragmatic problem-solving, clean modular UI components, third-party API integration, adaptability across frontend/backend/AI workflows.
+- **Growth areas:** Expanding formal automated testing coverage, large-scale distributed systems experience, and deeper production cloud/DevOps architecture beyond Docker/Railway/AWS fundamentals.
+- **Thrives in:** Product-focused teams and AI/SaaS startups where engineers own user-facing features end-to-end, iterate quickly, and collaborate closely with product and design.
 
 ### What Excites You
-<!-- What motivates you professionally -->
-- [PASSION_1]
-- [PASSION_2]
+- End-to-end feature ownership from responsive UI/UX to backend APIs and deployment
+- Shipping user-facing products that solve real-world problems
+- Learning and applying modern AI/cloud tools (Claude Code, Cursor, MCP, RAG, LLM APIs)
+- Collaborating closely with product and design teams in fast-moving environments
 
 ### Target Sectors
-<!-- Industries and companies you're targeting -->
-- [SECTOR_1]: [EXAMPLE_COMPANIES]
-- [SECTOR_2]: [EXAMPLE_COMPANIES]
+- SaaS & Product-Based Companies / Startups
+- AI / GenAI Startups & Developer Tooling
+- EdTech & FinTech Platforms
+- Travel-Tech & Consumer Web Products
 
 ### Deal-breakers
-<!-- Hard constraints on job search. Language requirements are handled separately and
-automatically from your Languages table above - don't duplicate them here. -->
-- [DEALBREAKER_1]
-- [DEALBREAKER_2]
+- Mandatory relocation to non-tech locations without a remote option
+- Unpaid internships or unpaid full-time roles
+- Long multi-year service bonds or lock-in agreements
+- Non-technical, BPO, customer/tech-support-only, or night-shift-only roles
+- Rigid bureaucracy, repetitive manual data entry, or legacy maintenance with zero ownership
 
 ## Repo Structure
 - `cv/` - LaTeX CV variants (moderncv template, banking style)

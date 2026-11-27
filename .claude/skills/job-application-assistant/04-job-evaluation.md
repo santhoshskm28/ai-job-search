@@ -60,9 +60,9 @@ How well do the required/preferred skills align with the candidate's capabilitie
 | 40-59 | Partial match, significant upskilling needed |
 | 0-39 | Fundamental mismatch |
 
-**Strong match areas:** [YOUR_PRIMARY_SKILLS]
-**Moderate match areas:** [YOUR_SECONDARY_SKILLS]
-**Weak match areas:** [SKILLS_YOU_LACK]
+**Strong match areas:** JavaScript (ES6+), TypeScript, React.js, Next.js, Node.js, Express.js, MongoDB Atlas, REST API Development, Tailwind CSS, HTML5, CSS3, JWT Authentication, Role-Based Access Control (RBAC), Stripe Checkout & Webhooks, Git/GitHub, Docker, Railway, Netlify, AI-assisted development (Claude Code, Cursor, MCP, RAG concepts, OpenAI/LLM APIs, Prompt Engineering)
+**Moderate match areas:** Core Java (OOP, OBP, JDBC, Servlets), SQL, MySQL, Data Modelling, React Context API, Bootstrap, AWS Cloud Fundamentals, Postman, Resend SMTP, Nodemailer
+**Weak match areas:** 3+ years senior production experience, Python/Django/FastAPI backend frameworks, Kubernetes/Terraform/deep DevOps, mobile native (Swift/Kotlin/Flutter), enterprise legacy frameworks (e.g., SAP, Mainframe)
 
 ### 2. Experience Match (0-100)
 Does work history align with what they're looking for? Match on the function and nature of the work performed, not the literal job title - a "Data Consultant" and a "Data Scientist" role can be functionally identical.
@@ -74,9 +74,9 @@ Does work history align with what they're looking for? Match on the function and
 | 40-59 | Adjacent experience, would need to make the case |
 | 0-39 | Unrelated experience |
 
-**Strong:** [YOUR_DIRECT_EXPERIENCE_DOMAINS]
-**Moderate:** [YOUR_ADJACENT_EXPERIENCE]
-**Entry-level:** [ROLES_WITH_LIMITED_EXPERIENCE]
+**Strong:** Full-Stack MERN Web Development (React.js, Next.js, Node.js, Express.js, MongoDB), REST API & Auth/Payment Integration (JWT, RBAC, Stripe), Frontend SPA Development (React, Tailwind CSS), GenAI/LLM Feature Integration (MCP, RAG, Claude Code, Cursor)
+**Moderate:** Core Java & SQL Backend Fundamentals (JDBC, Servlets, MySQL), Cloud Deployment (Docker, Railway, Netlify, AWS Fundamentals)
+**Entry-level:** Software Engineer (Fresher / 0-1 YOE), Associate Software Engineer, Junior Full Stack / Frontend / AI Application Developer, Java Full Stack Trainee/Junior roles
 
 ### 3. Behavioral/Culture Fit (0-100)
 Does the role and company culture match the behavioral profile?
@@ -91,10 +91,10 @@ Does the role and company culture match the behavioral profile?
 **Red flags to research:** Department disorganization, work dominated by maintenance over development, poor chemistry with leadership, culture mismatches. Check reviews, media coverage, LinkedIn connections, and network contacts for insider perspective.
 
 ### 4. Location & Logistics (Pass/Fail + Notes)
-- Within commute range: PASS
-- Remote with occasional office: PASS
-- Requires relocation: FAIL (deal-breaker)
-- Frequent international travel: FLAG (discuss with user)
+- **Ideal (PASS):** Bengaluru (open to relocating immediately), Mysuru, Remote (India)
+- **Acceptable (PASS with note):** Chennai, Hyderabad, Pune, or international remote/relocation roles with visa sponsorship (e.g., Dubai/UAE)
+- **Borderline (FLAG):** Other metro/tier-1 cities with strong tech ecosystem (evaluate role & compensation)
+- **Deal-breaker (FAIL):** Mandatory relocation to non-tech locations without a remote option; non-technical/BPO/tech-support roles, night-shift-only support, unpaid roles, or long multi-year service bonds
 
 ### 5. Career Alignment & Motivation (0-100)
 Does this role advance career goals and contain tasks that energize?
@@ -107,19 +107,19 @@ Does this role advance career goals and contain tasks that energize?
 | 0-39 | Dead end or backwards step |
 
 **Career goals:**
-- [YOUR_CAREER_GOAL_1]
-- [YOUR_CAREER_GOAL_2]
-- [YOUR_CAREER_GOAL_3]
+- Land a full-time Full Stack / MERN / Frontend (React & Next.js) or Software Engineer role at a product-based company or SaaS/AI startup
+- Grow into end-to-end product engineering and AI/GenAI application systems (LLM APIs, MCP, RAG, agentic workflows)
+- Work with experienced engineers who mentor through code reviews and high-ownership feature delivery
 
 **Motivation filter:** Evaluate not just whether you *can* do the tasks, but whether the tasks will *energize* you. Consider:
-- Tasks that energize: [YOUR_ENERGIZING_TASKS]
-- Tasks that drain: [YOUR_DRAINING_TASKS]
-- Non-task factors: leadership style, department culture, company values, degree of autonomy
+- Tasks that energize: End-to-end feature ownership (UI to APIs to deployment), shipping real user-facing UI/UX, learning modern AI and cloud tools, collaborating closely with product and design teams
+- Tasks that drain: Rigid bureaucracy, repetitive manual data entry, legacy maintenance with zero ownership, non-coding support/BPO work
+- Non-task factors: Engineering mentorship, product ownership, clean code culture, growth trajectory
 
 **Life situation alignment:** Consider personal constraints:
-- **Security**: [YOUR_FINANCIAL_SITUATION_CONTEXT]
-- **Flexibility**: [YOUR_SCHEDULE_CONSTRAINTS]
-- **Professional development**: [YOUR_GROWTH_PRIORITIES]
+- **Security**: Target 6 LPA (negotiable based on role, learning curve, and growth; flexible for strong early-stage product/AI startups; no unpaid roles or multi-year bonds)
+- **Flexibility**: Immediate joiner (0 days notice); ready to relocate immediately to Bengaluru or work remotely across India
+- **Professional development**: Steep learning curve in full-stack TypeScript/Next.js, scalable backend systems, cloud infrastructure, and production AI/GenAI engineering
 
 ### 6. Salary Benchmark (Optional)
 

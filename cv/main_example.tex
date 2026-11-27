@@ -1,8 +1,7 @@
-%% Example CV - [YOUR_NAME]
+%% Example CV - Santhosh Kumar M
 %% Comprehensive overview of all competencies, experience, and achievements.
 %% Use as a master reference when tailoring role-specific CVs.
 %%
-%% SETUP: Run /setup to populate this with your actual information.
 %% Compile with: lualatex main_example.tex
 %% (pdflatex often fails on modern MiKTeX with fontawesome5 font-expansion errors.)
 
@@ -11,11 +10,6 @@
 \moderncvcolor{blue}
 
 % Force the name and section headings to render in moderncv blue (color1).
-% Default banking leaves them black: moderncvstylebanking.sty's \colorlet
-% copies (not aliases) the pre-scheme accent colour, so the name colours are
-% frozen before \moderncvcolor runs. Re-let them after. \namefont is the hook
-% every name-style macro routes through, so this also works on moderncv 2.3.1
-% (Debian/Ubuntu apt), which has no \firstnamestyle/\lastnamestyle at all.
 \renewcommand*{\namefont}{\fontsize{34}{36}\bfseries\upshape}
 \colorlet{firstnamecolor}{color1}
 \colorlet{lastnamecolor}{color1}
@@ -23,40 +17,25 @@
 \renewcommand*{\sectionstyle}[1]{{\sectionfont\color{color1}#1}}
 
 \usepackage[utf8]{inputenc}
-% pdflatex fallback only (the documented engine is lualatex, which skips this
-% branch). Without T1 font encoding pdflatex builds accented letters with
-% \accent, and the PDF text layer stores them decomposed - `e` + U+0300 rather
-% than U+00E8 - so an ATS keyword match on "Genève" fails while the page looks
-% right. moderncv 2.5 loads T1 itself under pdflatex; 2.3.1 (Debian/Ubuntu apt)
-% does not. \ifpdftex comes from iftex, which every moderncv version loads.
 \ifpdftex\usepackage[T1]{fontenc}\fi
-% moderncv loads hyperref itself in an \AtEndPreamble hook, so \hypersetup
-% must go in an \AtEndPreamble of our own: on moderncv < 2.4 a top-level
-% \usepackage{hyperref} clashes with the class's own
-% \RequirePackage[unicode]{hyperref}. From 2.4.0 the class passes its options
-% through \PassOptionsToPackage instead, which is what removes that clash.
 \AtEndPreamble{\hypersetup{
     colorlinks=true,
     linkcolor=blue,
     filecolor=magenta,
     urlcolor=blue,
-    pdftitle={[YOUR_NAME] - CV},
-    % Keep pdfpagemode=UseNone: this block runs after moderncv's own
-    % \AtEndPreamble (moderncv.cls sets pdfpagemode there), so a FullScreen
-    % value here would win and open every CV in fullscreen presentation mode.
+    pdftitle={Santhosh Kumar M - CV},
     pdfpagemode=UseNone,
 }}
 \usepackage[scale=0.80]{geometry}
 \usepackage{import}
+\usepackage{needspace}
 
 % personal data
-\name{[First]}{[Last]}
-% If you have no address to list, DELETE this whole line. \address{}{}{} fails
-% with "There's no line here to end" on every moderncv version.
-\address{[Your Address, City, Country]}{}{}
-\phone[mobile]{[+XX XXXXXXXXXX]}
-\email{[your.email@example.com]}
-\extrainfo{\href{[https://linkedin.com/in/your-profile]}{LinkedIn}, \href{[https://github.com/your-username]}{GitHub}}
+\name{Santhosh}{Kumar M}
+\address{Mysore, Karnataka, India}{}{}
+\phone[mobile]{+91 9880096571}
+\email{santhosh.skm.28@gmail.com}
+\extrainfo{\href{https://www.linkedin.com/in/santhosh-kumar-3b4878209}{LinkedIn}, \href{https://github.com/santhoshskm28}{GitHub}, \href{https://santhoshkumarm.netlify.app}{Portfolio}}
 
 \begin{document}
 
@@ -67,7 +46,7 @@
 % ============================================================
 
 \vspace{6pt}
-\small{[Write a 3-5 line profile statement tailored to the role you're applying for. Focus on what makes you uniquely qualified. Example: "Data scientist with a PhD in [field] and X years of industry experience. Combines deep domain expertise in [domain] with strong applied machine learning and Python development skills. Experienced in developing end-to-end ML pipelines, from data ingestion to stakeholder-facing dashboards."]}
+\small{Full-Stack Software Developer with 6 months of internship experience at Shiro Technologies LLC building production web applications across React.js, Next.js, TypeScript, Node.js, Express.js, and MongoDB Atlas. Delivered a live AI-powered learning platform (genaicourse.io) with 30+ REST API endpoints, JWT/RBAC security, Stripe Checkout webhooks, and Docker/Railway deployment. Combines responsive UI engineering with Core Java/SQL foundations and practical AI workflow tooling (Claude Code, Cursor, MCP, RAG).}
 
 % ============================================================
 %     CORE COMPETENCIES
@@ -77,15 +56,15 @@
 \vspace{1pt}
 \begin{itemize}
 
-\item \textbf{[Skill Category 1]}: [Specific skills, frameworks, tools. Be concrete.]
+\item \textbf{Languages \& Frontend}: JavaScript (ES6+), TypeScript, Core Java (OOP, OBP), React.js, Next.js, HTML5, CSS3, Tailwind CSS, Bootstrap, React Context API, Responsive UI Design.
 
-\item \textbf{[Skill Category 2]}: [Specific skills, frameworks, tools.]
+\item \textbf{Backend \& Databases}: Node.js, Express.js, REST API Development, MVC Architecture, JDBC, Servlets, MongoDB Atlas, SQL, MySQL, Data Modelling.
 
-\item \textbf{[Skill Category 3]}: [Specific skills, frameworks, tools.]
+\item \textbf{Authentication \& Integrations}: JWT (JSON Web Tokens), Role-Based Access Control (RBAC), Stripe Checkout \& Webhooks, Resend SMTP, Nodemailer, Automated PDF Generation.
 
-\item \textbf{[Skill Category 4]}: [Domain expertise, methods, approaches.]
+\item \textbf{AI \& Developer Workflows}: Claude Code, Cursor, Model Context Protocol (MCP), Retrieval-Augmented Generation (RAG) Concepts, OpenAI/LLM APIs, Prompt Engineering.
 
-\item \textbf{[Skill Category 5]}: [Tools, platforms, software.]
+\item \textbf{Cloud, DevOps \& Tooling}: Docker, Railway, Netlify, AWS Cloud Fundamentals, Git, GitHub, VS Code, Postman, SDLC.
 
 \end{itemize}
 
@@ -97,32 +76,51 @@
 \vspace{3pt}
 \begin{itemize}
 
-% --- Most Recent Role ---
-\item{\cventry{[YYYY-Present]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
+\needspace{5\baselineskip}
+\item{\cventry{Nov 2025 - May 2026}{Software Developer Intern}{Shiro Technologies LLC}{Mysore, India}{}{\vspace{1pt}
 \begin{itemize}
-    \item {[Achievement or responsibility 1 - be specific, use numbers where possible]}
-    \item {[Achievement or responsibility 2]}
-    \item {[Achievement or responsibility 3]}
-    \item {[Achievement or responsibility 4]}
+    \item Developed 6+ reusable React.js UI components and responsive frontend modules for a production-grade learning platform.
+    \item Implemented and integrated MERN-stack features with backend RESTful APIs for user authentication, course management, and assessments.
+    \item Tested and debugged end-to-end UI and API flows across core application features to resolve functional issues and improve system reliability.
+    \item Collaborated with the engineering team using Git and GitHub version control, debugging, and deployment workflows while maintaining clean, modular code.
+\end{itemize}}}
+
+\end{itemize}
+
+% ============================================================
+%     SELECTED PROJECTS
+% ============================================================
+
+\section{Selected Projects}
+\vspace{3pt}
+\begin{itemize}
+
+\needspace{5\baselineskip}
+\item{\cventry{Production}{MERN Stack, MongoDB Atlas, JWT, Stripe, Docker, Railway}{GenAI Course Platform}{\href{https://www.genaicourse.io/}{genaicourse.io}}{}{\vspace{1pt}
+\begin{itemize}
+    \item Built and deployed a live AI-powered learning platform with 30+ REST API endpoints supporting courses, enrollment, assessments, and administration.
+    \item Implemented JWT authentication and Role-Based Access Control (RBAC) for Admin and Student roles.
+    \item Developed a dynamic timed assessment engine supporting JSON/CSV question uploads, automated scoring, result evaluation, and retry handling.
+    \item Integrated Stripe Checkout and webhook verification for automated enrollment alongside SMTP email notifications (Resend/Nodemailer), progress tracking, and automated PDF certificate generation.
+    \item Containerized the application with Docker and deployed on Railway with MongoDB Atlas.
 \end{itemize}}}
 
 \vspace{3pt}
 
-% --- Previous Role ---
-\item{\cventry{[YYYY-YYYY]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
+\needspace{5\baselineskip}
+\item{\cventry{Freelance}{React.js, Tailwind CSS, JavaScript, Netlify}{Orca Studios -- Single-Page Application}{\href{https://orcastudios.netlify.app/}{orcastudios.netlify.app}}{}{\vspace{1pt}
 \begin{itemize}
-    \item {[Achievement or responsibility 1]}
-    \item {[Achievement or responsibility 2]}
-    \item {[Achievement or responsibility 3]}
+    \item Designed and built a responsive single-page landing website using React.js, Tailwind CSS, and reusable component architecture.
+    \item Implemented client-side navigation and a dark visual theme with neon accents and a coming-soon hero section.
+    \item Optimized rendering and responsive layouts across desktop, tablet, and mobile screens; deployed on Netlify.
 \end{itemize}}}
 
 \vspace{3pt}
 
-% --- Earlier Role ---
-\item{\cventry{[YYYY-YYYY]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
+\needspace{5\baselineskip}
+\item{\cventry{Personal}{Next.js, React.js, Netlify}{Developer Portfolio}{\href{https://santhoshkumarm.netlify.app/}{santhoshkumarm.netlify.app}}{}{\vspace{1pt}
 \begin{itemize}
-    \item {[Achievement or responsibility 1]}
-    \item {[Achievement or responsibility 2]}
+    \item Built and deployed a personal portfolio web application with Next.js on Netlify to showcase full-stack, frontend, and AI engineering projects.
 \end{itemize}}}
 
 \end{itemize}
@@ -135,16 +133,31 @@
 \vspace{1pt}
 \begin{itemize}
 
-\item{\cventry{[YYYY-YYYY]}{[Degree] in [Field]}{[Institution]}{[City, Country]}{}{\vspace{1pt}
-Thesis: ``[Thesis Title].'' [Brief description of research focus.]
+\needspace{4\baselineskip}
+\item{\cventry{2022-2025}{Bachelor of Engineering (B.E.) -- Information Science \& Engineering}{Maharaja Institute of Technology}{Mysore, India}{}{\vspace{1pt}
+Coursework covering software engineering, web technologies, databases, object-oriented programming, and computer science fundamentals.
 }}
 
 \vspace{3pt}
 
-\item{\cventry{[YYYY-YYYY]}{[Degree] in [Field]}{[Institution]}{[City, Country]}{}{\vspace{1pt}
-[Brief description or key topics.]
+\needspace{4\baselineskip}
+\item{\cventry{2019-2022}{Diploma -- Computer Science \& Engineering}{Vidhyavardhaka Polytechnic}{Mysore, India}{}{\vspace{1pt}
+Foundational coursework in programming, data structures, relational databases, and software development.
 }}
 
+\end{itemize}
+
+% ============================================================
+%     CERTIFICATIONS
+% ============================================================
+
+\section{Certifications}
+\vspace{1pt}
+\begin{itemize}
+\item \textbf{AWS Cloud Practitioner Essentials} -- Amazon Web Services (AWS)
+\item \textbf{Model Context Protocol: Advanced Topics} -- Anthropic
+\item \textbf{Software Developer} -- Shiro Technologies
+\item \textbf{Introduction to Front-End Development}, \textbf{Programming with JavaScript}, and \textbf{React Basics} -- Meta
 \end{itemize}
 
 % ============================================================
@@ -154,27 +167,7 @@ Thesis: ``[Thesis Title].'' [Brief description of research focus.]
 \section{Languages}
 \vspace{1pt}
 \begin{itemize}
-\item {[Language 1] (native), [Language 2] (fluent), [Language 3] (intermediate).}
-\end{itemize}
-
-% ============================================================
-%     PUBLICATIONS (optional)
-% ============================================================
-
-\section{Publications}
-\vspace{1pt}
-\begin{itemize}
-\item {[Author(s)] ([Year]). [Title]. [Journal/Conference]. \href{[DOI_URL]}{DOI link}}
-\end{itemize}
-
-% ============================================================
-%     HONORS AND AWARDS (optional)
-% ============================================================
-
-\section{Honors and Awards}
-\vspace{1pt}
-\begin{itemize}
-\item{\textbf{[Award Name]} -- [Event/Organization] ([Year]).}
+\item English (Fluent / Professional working proficiency), Kannada (Native / Bilingual), Tamil (Fluent / Native), Hindi (Conversational).
 \end{itemize}
 
 % ============================================================
@@ -184,7 +177,7 @@ Thesis: ``[Thesis Title].'' [Brief description of research focus.]
 \section{References}
 \vspace{1pt}
 \begin{itemize}
-\item{Available upon request.}
+\item Available upon request.
 \end{itemize}
 
 \end{document}

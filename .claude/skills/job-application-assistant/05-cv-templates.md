@@ -66,7 +66,7 @@ A compile that stops on ``! LaTeX Error: File `<file>' not found`` (a `.sty` or 
     linkcolor=blue,
     filecolor=magenta,
     urlcolor=blue,
-    pdftitle={[YOUR_NAME] - CV},
+    pdftitle={Santhosh Kumar M - CV},
     % Keep pdfpagemode=UseNone: this block runs after moderncv's own
     % \AtEndPreamble (moderncv.cls sets pdfpagemode there), so a FullScreen
     % value here would win and open every CV in fullscreen presentation mode.
@@ -76,13 +76,13 @@ A compile that stops on ``! LaTeX Error: File `<file>' not found`` (a `.sty` or 
 \usepackage{import}
 
 % Personal data
-\name{[FIRST_NAME]}{[LAST_NAME]}
+\name{Santhosh}{Kumar M}
 % If you have no address to list, DELETE this whole line. \address{}{}{} fails
 % with "There's no line here to end" on every moderncv version.
-\address{[YOUR_ADDRESS]}{}{}
-\phone[mobile]{[YOUR_PHONE]}
-\email{[YOUR_EMAIL]}
-\extrainfo{\href{[YOUR_LINKEDIN_URL]}{LinkedIn}, \href{[YOUR_GITHUB_URL]}{GitHub}}
+\address{Mysore, Karnataka, India}{}{}
+\phone[mobile]{+91 9880096571}
+\email{santhosh.skm.28@gmail.com}
+\extrainfo{\href{https://www.linkedin.com/in/santhosh-kumar-3b4878209}{LinkedIn}, \href{https://github.com/santhoshskm28}{GitHub}, \href{https://santhoshkumarm.netlify.app}{Portfolio}}
 
 \begin{document}
 \makecvtitle
@@ -143,12 +143,14 @@ When the role sits outside your home domain, **lead with the domain-transfer arg
 
 **Create 2-3 profile statement templates for your main role types:**
 
-<!-- SETUP: These are populated based on your background -->
-**For [YOUR_PRIMARY_ROLE_TYPE] roles:**
-> [YOUR_PROFILE_STATEMENT_TEMPLATE_1]
+**For Full Stack / MERN Developer roles:**
+> Full-Stack Developer with 6 months of software development internship experience at Shiro Technologies LLC and end-to-end production delivery across React.js, Next.js, TypeScript, Node.js, Express.js, and MongoDB Atlas. Built and deployed a live AI-powered learning platform (genaicourse.io) featuring 30+ REST API endpoints, JWT/RBAC authentication, Stripe Checkout webhooks, and Docker/Railway deployment. Combines clean, modular UI engineering with practical AI workflow tooling (Claude Code, Cursor, MCP, RAG) and Core Java/SQL foundations.
 
-**For [YOUR_SECONDARY_ROLE_TYPE] roles:**
-> [YOUR_PROFILE_STATEMENT_TEMPLATE_2]
+**For Frontend (React / Next.js) Developer roles:**
+> Frontend-focused Full Stack Developer experienced in building responsive, component-driven web applications using React.js, Next.js, TypeScript, JavaScript (ES6+), and Tailwind CSS. Delivered 6+ reusable React UI modules during a 6-month internship at Shiro Technologies LLC alongside live production and freelance web applications (genaicourse.io, orcastudios.netlify.app, santhoshkumarm.netlify.app). Focused on clean state management, REST API integration, and smooth user experience across desktop and mobile devices.
+
+**For AI / GenAI Application Developer roles:**
+> Full-Stack Software Engineer building production web applications and AI-assisted workflows across React.js, Next.js, TypeScript, Node.js, and MongoDB. Shipped a live AI-powered course platform (genaicourse.io) with automated assessment pipelines, role-based access, and payment/email integrations, and holds Anthropic's Model Context Protocol: Advanced Topics certification. Leverages Claude Code, Cursor, MCP, RAG concepts, and LLM APIs to rapidly prototype, debug, and deliver reliable user-facing products.
 
 Statements labeled *[Used for: <company>_<role>]* were extracted from archived application drafts by `/setup` Path A. They are **phrasing references, never fact sources**: when drafting from one, every factual claim still comes from `01-candidate-profile.md` - a past tailored draft does not vouch for its own accuracy.
 
